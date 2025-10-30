@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bryce Walker – Hogwarts Fan Wiki</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      line-height: 1.6;
+      background: #f8f8f8;
+      color: #333;
+    }
+    .container {
+      max-width: 800px;
+      margin: auto;
+      background: #fff;
+      padding: 20px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h1, h2, h3 {
+      color: #2a3d66;
+    }
+    .infobox {
+      float: right;
+      width: 40%;
+      margin: 10px 0 20px 20px;
+      padding: 10px;
+      background: #eef6ff;
+      border: 1px solid #ccddee;
+    }
+    .infobox dt {
+      font-weight: bold;
+      margin-top: 8px;
+    }
+    .clear { clear: both; }
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+    footer {
+      text-align: center;
+      margin-40px 0;
+      font-size: 0.9em;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Bryce Walker</h1>
+
+    <div class="infobox">
+      <h2>Profile</h2>
+      <dl>
+        <dt>Name:</dt> <dd>Bryce Walker</dd>
+        <dt>House:</dt> <dd>Ravenclaw</dd>
+        <dt>Year:</dt> <dd>5th Year (during Triwizard Tournament)</dd>
+        <dt>Wand:</dt> <dd>11″ Rowan wood, unicorn hair core</dd>
+        <dt>Patronus:</dt> <dd>Silver-eagle silhouette</dd>
+        <dt>Key Traits:</dt> <dd>Quiet, observant, loyal, practical courage</dd>
+      </dl>
+    </div>
+
+    <p><img src="https://via.placeholder.com/600x300?text=Hogwarts+Great+Hall" alt="Hogwarts Great Hall"></p>
+
+    <h2>Biography & Timeline</h2>
+    <p>Bryce Walker, hailing from a modest wizarding family, was sorted into Ravenclaw in his first year at Hogwarts School of Witchcraft and Wizardry. In his fifth year (the time of the Triwizard Tournament) he found himself drawn into the events unfolding at the school: the Welcome Feast, the tournament announcement, and later the chaos following the Quidditch World Cup.</p>
+
+    <p>Though not a competitor himself, Bryce’s role in this fan-version of the story sees him helping younger students during a forest evacuation and quietly showing courage during the graveyard aftermath.</p>
+
+    <h2>Notable “Appearances” (Fan Version)</h2>
+    <ul>
+      <li><strong>Welcome Feast Incident:</strong> Seated at the Ravenclaw table, he exchanges a glance with a Slytherin student when the Goblet of Fire sparks.</li>
+      <li><strong>Forest Evacuation:</strong> Helps younger Ravenclaws retreat, using charm magic to clear obstacles.</li>
+      <li><strong>Graveyard Edge Witness:</strong> Injured ankle, watches the duel from beyond the wall – one of the few who sees the ghostly form post-Priori Incantatem.</li>
+    </ul>
+
+    <h2>Character Profile & Skills</h2>
+    <table border="1" cellpadding="6" cellspacing="0">
+      <tr><th>Attribute</th><th>Detail</th></tr>
+      <tr><td>Intelligence</td><td>High — excels in Ancient Runes & Magical Theory</td></tr>
+      <tr><td>Courage</td><td>Moderate — steady, not reckless</td></tr>
+      <tr><td>Leadership</td><td>Emerging — mentors younger students quietly</td></tr>
+      <tr><td>Special Skills</td><td>Charms, Non-verbal Magic</td></tr>
+      <tr><td>Weaknesses</td><td>Tends to hide in shadows; undervalues self</td></tr>
+    </table>
+
+    <h2>Motivations & Themes</h2>
+    <p>Bryce represents the “ordinary student” caught in extraordinary events. His story explores:</p>
+    <ul>
+      <li>Quiet courage instead of flashy heroics.</li>
+      <li>Scholar-warrior hybrid — Ravenclaw knowledge + practical action.</li>
+      <li>Underdog appeal — not chosen for tournament, yet still steps up.</li>
+    </ul>
+
+    <h2>Fan “Legacy” & Fandom Impact</h2>
+    <p>In fan-art and fan-fiction, Bryce is often depicted in Ravenclaw robes helping other students invisibly behind the scenes. A popular meme: <em>“When you didn’t enter the Triwizard Tournament… but the Triwizard Tournament enters you.”</em></p>
+
+    <div class="clear"></div>
+
+    <h2>Canonical Reality Check</h2>
+    <p>There is no canon character named Bryce Walker in the official Harry Potter series. The major background characters at Hogwarts during this era include students like Padma Patil and Michael Corner, but none by this name. Hence this is purely a fan-created “what if?” character.</p>
+
+    <footer>
+      <p>© 2025 Hogwarts Fan Wiki – This page is fan-fiction / non-canonical content.</p>
+    </footer>
+  </div>
+</body>
+</html>
